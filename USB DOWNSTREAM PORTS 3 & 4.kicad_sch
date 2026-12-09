@@ -2884,6 +2884,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "USB DOWNSTREAM PORTS 3 & 4"
+		(exclude_from_sim no)
+		(at 205.74 40.005 0)
+		(effects
+			(font
+				(size 5 5)
+			)
+		)
+		(uuid "5788859c-46c7-45b1-8d1a-5644d1e3d740")
+	)
 	(junction
 		(at 300.99 101.6)
 		(diameter 0)

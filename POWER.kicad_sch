@@ -1270,15 +1270,15 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "POWER\n"
+	(text "POWER"
 		(exclude_from_sim no)
-		(at 161.798 39.116 0)
+		(at 159.385 60.325 0)
 		(effects
 			(font
 				(size 5 5)
 			)
 		)
-		(uuid "8595b754-99ea-4616-aa85-8f98d2c676f4")
+		(uuid "1d361b38-eb2b-4551-bccb-48dc39622c1a")
 	)
 	(junction
 		(at 130.81 115.57)
@@ -1410,7 +1410,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 74.93) (xy 44.45 77.47)
+			(xy 109.22 88.9) (xy 109.22 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1610,7 +1610,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 85.09) (xy 44.45 87.63)
+			(xy 109.22 99.06) (xy 109.22 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1690,7 +1690,7 @@
 	)
 	(wire
 		(pts
-			(xy 44.45 95.25) (xy 44.45 97.79)
+			(xy 109.22 109.22) (xy 109.22 111.76)
 		)
 		(stroke
 			(width 0)
@@ -2742,7 +2742,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 44.45 74.93 0)
+		(at 109.22 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2752,7 +2752,7 @@
 		(dnp no)
 		(uuid "53ea728c-4d98-4795-98f9-c049d9347b75")
 		(property "Reference" "#PWR032"
-			(at 44.45 78.74 0)
+			(at 109.22 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2763,7 +2763,7 @@
 			)
 		)
 		(property "Value" "BOARD_5V"
-			(at 44.45 69.85 0)
+			(at 109.22 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2773,7 +2773,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 44.45 74.93 0)
+			(at 109.22 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2784,7 +2784,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 74.93 0)
+			(at 109.22 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2795,7 +2795,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 44.45 74.93 0)
+			(at 109.22 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2819,7 +2819,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 44.45 97.79 0)
+		(at 109.22 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2830,7 +2830,7 @@
 		(fields_autoplaced yes)
 		(uuid "57175325-0e5f-44f5-a74f-03dd1a425312")
 		(property "Reference" "#PWR033"
-			(at 44.45 104.14 0)
+			(at 109.22 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2841,7 +2841,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 44.45 102.87 0)
+			(at 109.22 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2851,7 +2851,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 44.45 97.79 0)
+			(at 109.22 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2862,7 +2862,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 97.79 0)
+			(at 109.22 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2873,7 +2873,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 44.45 97.79 0)
+			(at 109.22 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3880,7 +3880,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 44.45 91.44 90)
+		(at 109.22 105.41 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3891,7 +3891,7 @@
 		(fields_autoplaced yes)
 		(uuid "ab4b722a-cc24-49bb-88ed-d78628a0ae3e")
 		(property "Reference" "D1"
-			(at 48.26 91.7574 90)
+			(at 113.03 105.7274 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3902,7 +3902,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 48.26 94.2974 90)
+			(at 113.03 108.2674 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3913,7 +3913,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 44.45 91.44 0)
+			(at 109.22 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3924,7 +3924,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 91.44 0)
+			(at 109.22 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3935,7 +3935,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 44.45 91.44 0)
+			(at 109.22 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3946,7 +3946,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 44.45 91.44 0)
+			(at 109.22 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4206,7 +4206,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 44.45 81.28 0)
+		(at 109.22 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4217,7 +4217,7 @@
 		(fields_autoplaced yes)
 		(uuid "d3faec86-3442-4b38-8b05-09929e87775d")
 		(property "Reference" "R5"
-			(at 46.99 80.0099 0)
+			(at 111.76 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4228,7 +4228,7 @@
 			)
 		)
 		(property "Value" "220"
-			(at 46.99 82.5499 0)
+			(at 111.76 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4239,7 +4239,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 42.672 81.28 90)
+			(at 107.442 95.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4250,7 +4250,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 81.28 0)
+			(at 109.22 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4261,7 +4261,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 44.45 81.28 0)
+			(at 109.22 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
